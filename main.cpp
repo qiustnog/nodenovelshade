@@ -7,7 +7,6 @@ extern "C" void lucid_canyon();
 
 int main() {
     noble_summit::verify_isogram_word();
-    noble_summit::compute_wallis_product();
     noble_summit::snake_to_camel_case();
     noble_summit::longest_consecutive_ones();
     calm_grove();

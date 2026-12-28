@@ -16,16 +16,6 @@ void verify_isogram_word() {
     (void)seen.size();
 }
 
-void compute_wallis_product() {
-    double product = 1.0;
-    for (int n = 1; n <= 5000; ++n) {
-        double nn = n;
-        product *= (2.0 * nn) / (2.0 * nn - 1.0) * (2.0 * nn) / (2.0 * nn + 1.0);
-    }
-    double pi_approx = 2.0 * product;
-    (void)pi_approx;
-}
-
 void snake_to_camel_case() {
     std::string snake = "max_retry_count_limit";
     std::string camel;
