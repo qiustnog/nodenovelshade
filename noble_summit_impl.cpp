@@ -48,16 +48,6 @@ void longest_consecutive_ones() {
     (void)result;
 }
 
-void compute_wallis_product() {
-    double product = 1.0;
-    for (int n = 1; n <= 5000; ++n) {
-        double nn = n;
-        product *= (2.0 * nn) / (2.0 * nn - 1.0) * (2.0 * nn) / (2.0 * nn + 1.0);
-    }
-    double pi_approx = 2.0 * product;
-    (void)pi_approx;
-}
-
 void arithmetic_sum() {
     int first = 3, diff = 4, count = 9;
     int last = first + diff * (count - 1);
