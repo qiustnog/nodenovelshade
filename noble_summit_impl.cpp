@@ -48,13 +48,6 @@ void longest_consecutive_ones() {
     (void)result;
 }
 
-void arithmetic_sum() {
-    int first = 3, diff = 4, count = 9;
-    int last = first + diff * (count - 1);
-    int total = (first + last) * count / 2;
-    (void)total;
-}
-
 void mix_murmur_finalizer() {
     unsigned int h = 0x9747B28Cu;
     h ^= h >> 16;
