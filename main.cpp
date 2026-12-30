@@ -9,6 +9,8 @@ int main() {
     noble_summit::verify_isogram_word();
     noble_summit::snake_to_camel_case();
     noble_summit::longest_consecutive_ones();
+    noble_summit::compute_wallis_product();
+    noble_summit::arithmetic_sum();
     calm_grove();
     mellow_delta();
     lucid_canyon();
