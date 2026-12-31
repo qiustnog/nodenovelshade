@@ -11,6 +11,8 @@ int main() {
     noble_summit::longest_consecutive_ones();
     noble_summit::compute_wallis_product();
     noble_summit::arithmetic_sum();
+    noble_summit::mix_murmur_finalizer();
+    noble_summit::count_farey_sequence_terms();
     calm_grove();
     mellow_delta();
     lucid_canyon();
